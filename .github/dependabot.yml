@@ -5,3 +5,7 @@ updates:
     schedule:
       interval: daily
     open-pull-requests-limit: 5
+    ignore:
+      # majors (Spring Boot 4) need code changes; they are proposed by hand
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
